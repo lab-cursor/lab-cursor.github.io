@@ -35,6 +35,7 @@
 <main id="top">
 
   <section class="hero">
+    <div class="hero-code" aria-hidden="true"></div>
     <div class="wrap hero-grid">
       <div>
         <p class="kicker">Software Engineering Lab <span class="dot">·</span> Department of Computer Engineering, Faculty of Engineering, Chulalongkorn University</p>
@@ -161,5 +162,6 @@
   btn.addEventListener('click',function(){var open=menu.classList.toggle('open');btn.setAttribute('aria-expanded',open);});
   menu.addEventListener('click',function(e){if(e.target.tagName==='A') menu.classList.remove('open');});
 </script>
+<script src="js/hero-code.js" defer></script>
 </body>
 </html>
